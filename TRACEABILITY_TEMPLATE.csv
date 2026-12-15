@@ -1,0 +1,6 @@
+Requirement ID,Implementation file,Test ID,Expected result,Observed result,Evidence,Status
+CM-LEX-001,cminorcc/lexer.py,,,,,NOT STARTED
+CM-SYN-001,cminorcc/parser.py,,,,,NOT STARTED
+CM-SEM-001,cminorcc/semantic.py,,,,,NOT STARTED
+CM-IR-001,cminorcc/ir.py,,,,,NOT STARTED
+CM-CG-001,cminorcc/llvm_backend.py,,,,,NOT STARTED
